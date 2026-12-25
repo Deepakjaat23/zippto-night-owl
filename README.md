@@ -5,7 +5,7 @@ Should Zippto keep midnight-to-4 AM delivery, and should night delivery stay fre
 **Answer:** end night free delivery, do not expand, keep Bengaluru (and Mumbai on watch), and test a 2-store setup in Gurugram and Hyderabad with a stop rule. See [CFO memo](reports/cfo_memo.md) and [full report](reports/zippto_night_owl_report.pdf).
 
 - Dashboard: https://zippto-night-owl-aczofurqkk3bqnhf6cmlua.streamlit.app/
-- Report link: `TODO after publishing`
+- Report link: https://drive.google.com/file/d/1FQE7uPlgxenMTip9tYg9jOgSKLDRiq4n/view?usp=sharing
 
 ## Headline results (28 Sep to 22 Nov 2026)
 | Measure | Night | Day |
