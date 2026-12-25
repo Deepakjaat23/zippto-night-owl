@@ -1,0 +1,7 @@
+step,rows
+Raw rows,340249
+Less duplicate order rows,-3702
+Less test orders,-900
+Less refund rows (moved to refund table),-10005
+Less cancelled orders,-8661
+Cleaned delivered orders,316981

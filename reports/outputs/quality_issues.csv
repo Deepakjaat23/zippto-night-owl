@@ -1,0 +1,11 @@
+issue,rows,treatment
+Exact duplicate rows (all 15 raw columns equal),1133,Subset of duplicate order-ID rows
+Extra rows with a repeated order_id,3702,Removed after IST and city normalisation
+UTC-stamped rows (end in Z),102224,Converted to IST
+Rows with a non-canonical city spelling,102359,Mapped to 4 cities
+Test rows (raw),917,Excluded
+"Cancelled rows (after dedup, non-test)",8661,Excluded from delivered analysis
+"Refund rows (after dedup, non-test)",10005,"Kept separate, linked to original"
+Missing delivered_minutes (raw),18921,Expected for cancelled and refund rows
+Missing promo_code (raw),280899,Means no promo
+Orphan refunds / unknown dimension keys,0,Asserted in code

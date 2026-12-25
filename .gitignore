@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/raw/*
+!data/raw/README.md
+data/processed/orders_clean.parquet
+data/processed/raw_flags.parquet

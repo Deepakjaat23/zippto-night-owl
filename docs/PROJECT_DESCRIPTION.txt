@@ -1,0 +1,3 @@
+Cleaned 340k raw grocery orders and answered 12 business questions on Zippto's night delivery with DuckDB SQL, cross-checked in pandas.
+Analysed a 42,000-customer randomised free-delivery test with unit economics, confidence intervals and a novelty-effect check.
+Delivered a Streamlit dashboard, PDF report and CFO memo: end night free delivery, do not expand, and trial fewer night stores in two cities.
